@@ -7,30 +7,35 @@ def quiz_game():
             "answer": "A",
             "explanation": "[] creates an empty list, so type() returns <class 'list'>."
         },
+        
         {
             "question": "Which keyword defines a function in Python?",
             "options": ["A) function", "B) def", "C) fun", "D) define"],
             "answer": "B",
             "explanation": "Python uses 'def' to define functions."
         },
+        
         {
             "question": "What does len('hello') return?",
             "options": ["A) 4", "B) 6", "C) 5", "D) Error"],
             "answer": "C",
             "explanation": "The string 'hello' has 5 characters."
         },
+        
         {
             "question": "Which of these is a mutable data type?",
             "options": ["A) tuple", "B) string", "C) list", "D) int"],
             "answer": "C",
             "explanation": "Lists are mutable — you can add, remove, or change elements."
         },
+        
         {
             "question": "What is 10 // 3 in Python?",
             "options": ["A) 3.33", "B) 4", "C) 3", "D) 1"],
             "answer": "C",
             "explanation": "// is floor division, returning the integer part of the result."
         }
+        
     ]
     
     score = 0
